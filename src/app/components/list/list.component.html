@@ -1,0 +1,38 @@
+<div class="card">
+  <div class="header">
+    <h2 class="title">Usuarios</h2>
+    <input 
+      type="text"
+      class="search-input"
+      placeholder="Buscar nombre..."
+      [(ngModel)]="searchTerm"
+      (keyup.enter)="searchUser()"
+    />
+  </div>
+
+  <hr class="divider" />
+  <div class="table-container">
+    <table class="user-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nombre</th>
+          <th>Teléfono</th>
+          <th>Email</th>
+          <th>Empresa</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let user of filteredUsers; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ user.name }}</td>
+          <td>{{ user.phone }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.company.name }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

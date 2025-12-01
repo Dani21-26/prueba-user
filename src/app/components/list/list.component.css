@@ -1,0 +1,67 @@
+/* Caontenifo general */
+.card {
+  width: 100%;
+  background: #ffffff;
+  padding: 25px;
+  height: 1;
+  margin-right: 0px;
+  border-radius: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  
+}
+
+/* Título + buscador */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 20px;
+  color: #333333;
+  margin: 0;
+}
+
+.divider {
+  margin-top: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+/* búsqueda */
+.search-input {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 180px;
+}
+
+
+.table-container {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.user-table th {
+  text-align: left;
+  padding: 10px;
+  color: #333333;
+}
+
+.user-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.user-table tr:hover {
+  background: #f9f9f9;
+}

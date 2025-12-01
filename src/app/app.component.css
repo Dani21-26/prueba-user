@@ -1,0 +1,79 @@
+/* Layout general */
+.container-dashboard {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f1f1f2;
+}
+
+.sidebar {
+  width: 100px;
+  background: #f1f1f2;
+  padding: 30px 20px;
+  
+}
+
+.sidebar-title {
+  font-size: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-item {
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Contenedor de los usuarios*/
+.content {
+  flex: 1;
+  padding: 40px;
+  position: relative;
+}
+
+
+.dashboard-header {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Botones */
+.btn-outline {
+  padding: 8px 18px;
+  border: 1px solid #c1c0c0;
+  background: transparent;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 8px 18px;
+  background: #8d8c8c;
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.card-usuario {
+  margin-top: 50px;
+  margin-left: 100px;
+ 
+}
+
